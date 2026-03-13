@@ -1,4 +1,4 @@
-# Hi 👋 I'm Shahreyar Aalam
+⁸# Hi 👋 I'm Shahreyar Alam
 
 🎓 Bachelor of Computer Applications (BCA) Student  
 💻 Aspiring Data Analyst & Software Developer  
